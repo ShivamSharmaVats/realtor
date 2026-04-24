@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tools | Home Match Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1><a href="index.html">Home Match Guide</a></h1>
+        <div class="nav-links">
+          <a href="listings.html">Listings</a>
+          <a href="realtors.html">Realtors</a>
+          <a href="areas.html">Areas</a>
+          <a class="active" href="tools.html">Tools</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+      <section class="hero-content">
+        <p class="tag">Buyer & Seller Tools</p>
+        <h2>Use practical checklists before you make decisions</h2>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <h3>Find Something In Your Area Now</h3>
+        <form id="areaFinderForm" class="area-finder-form">
+          <input id="areaName" type="text" placeholder="City or ZIP" />
+          <select id="intent" aria-label="Your goal">
+            <option value="buy">I want to buy</option>
+            <option value="sell">I want to sell</option>
+            <option value="rent">I want to rent</option>
+          </select>
+          <button type="submit" class="button">Build Plan</button>
+        </form>
+        <p id="areaResult" class="area-result" aria-live="polite"></p>
+      </section>
+
+      <section class="section">
+        <h3>Useful Tools</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Budget Planning</h4>
+            <ul class="info-list">
+              <li>Set monthly payment range</li>
+              <li>Include taxes and insurance</li>
+              <li>Leave room for repairs and reserves</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Pre-Approval Checklist</h4>
+            <ul class="info-list">
+              <li>Recent pay stubs and tax returns</li>
+              <li>Bank statements and ID</li>
+              <li>Debt and recurring payment list</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Offer Strategy</h4>
+            <ul class="info-list">
+              <li>Review nearby sold comps</li>
+              <li>Decide contingency structure</li>
+              <li>Set your max offer in advance</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Closing Week Plan</h4>
+            <ul class="info-list">
+              <li>Schedule final walkthrough</li>
+              <li>Confirm wire instructions safely</li>
+              <li>Set utilities and move timeline</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>Common Mistakes To Avoid</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Financial Mistakes</h4>
+            <p>Do not open major new debt while in escrow.</p>
+          </article>
+          <article class="card">
+            <h4>Inspection Mistakes</h4>
+            <p>Do not skip inspection details because a home "looks updated."</p>
+          </article>
+          <article class="card">
+            <h4>Timeline Mistakes</h4>
+            <p>Do not wait until the last week to plan insurance and utilities.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Home Match Guide • Real-world tools for better housing decisions</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

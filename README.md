@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Relatora Frontend (Next.js 16 + Prisma + Auth)
 
-## Getting Started
+This app keeps the existing Relatora frontend style and adds:
 
-First, run the development server:
+- secure sign up / sign in / sign out
+- role-based access (`USER`, `ADMIN`)
+- protected admin dashboard
+- full listing CRUD from admin
+- database-backed listings for homepage, listings, rent, and house detail pages
+
+## 1. Environment variables
+
+Copy `.env.example` to `.env` and update values:
+
+```bash
+cp .env.example .env
+```
+
+Required values:
+
+- `DATABASE_URL`
+- `AUTH_SECRET`
+
+Optional seed overrides:
+
+- `ADMIN_EMAIL`
+- `ADMIN_PASSWORD`
+- `ADMIN_NAME`
+
+## 2. Install and generate Prisma client
+
+```bash
+npm install
+npm run prisma:generate
+```
+
+## 3. Run database migrations
+
+```bash
+npm run prisma:migrate -- --name init
+```
+
+## 4. Seed default admin + starter listings
+
+```bash
+npm run prisma:seed
+```
+
+Default admin if not overridden in `.env`:
+
+- email: `admin@relatora.com`
+- password: `Admin123!`
+
+## 5. Run the app
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Key routes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/signin` - login page
+- `/signup` - account creation
+- `/admin` - protected admin dashboard (admin role only)
+- `/listings` - active sale listings
+- `/rent` - active rental listings
+- `/house/[id]` - listing detail page
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Legacy `.html` URLs are redirected in `next.config.ts`.

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buy Homes | Home Match Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="action-bar">
+        <a class="active" href="listings.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="sell.html">Sell</a>
+        <a href="mortgage.html">Get a mortgage</a>
+        <a href="agents.html">Find an agent</a>
+        <a href="manage-rentals.html">Manage rentals</a>
+        <a href="advertise.html">Advertise</a>
+        <a href="help.html">Get help</a>
+      </div>
+      <div class="nav"><h1><a href="index.html">Home Match</a></h1></div>
+      <section class="hero-content">
+        <p class="tag">For purchase</p>
+        <h2>Homes for sale</h2>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="back-row"><a class="button button-secondary" href="index.html">Back to Home</a></div>
+        <div class="filters">
+          <input type="text" id="searchCity" placeholder="City" />
+          <select id="regionFilter"><option value="any">Any region</option><option value="high-desert">High Desert</option><option value="oak-hills">Oak Hills</option><option value="inland-empire">Inland Empire</option><option value="greater-la">Greater LA</option><option value="southwest">Southwest</option></select>
+          <select id="bedsFilter"><option value="any">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option><option value="5">5+ beds</option></select>
+          <select id="priceFilter"><option value="any">Any price</option><option value="500000">Up to $500k</option><option value="700000">Up to $700k</option><option value="900000">Up to $900k</option></select>
+          <button id="resetFilters" class="button button-secondary" type="button">Reset</button>
+        </div>
+
+        <div class="scroll-row" id="listingsGrid" data-listing-mode="buy"></div>
+        <p id="noResults" class="no-results" hidden>No match.</p>
+      </section>
+    </main>
+
+    <footer><p>Buy homes</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

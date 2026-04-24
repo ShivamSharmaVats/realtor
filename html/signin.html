@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In | Nero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth-page">
+    <section class="auth-shell">
+      <article class="auth-panel">
+        <a class="auth-home-link" href="index.html">← Back to Home</a>
+        <h1 id="authHeading">Sign in</h1>
+
+        <div class="auth-switch">
+          <button id="showSignInBtn" class="auth-tab auth-tab-active" type="button">Sign in</button>
+          <button id="showCreateBtn" class="auth-tab" type="button">Create account</button>
+        </div>
+
+        <form id="signInForm" class="auth-form">
+          <label>Email or username
+            <input id="signInEmail" type="text" placeholder="user" required />
+          </label>
+          <label>Password
+            <input id="signInPassword" type="password" placeholder="password" required />
+          </label>
+          <button id="signInBtn" class="auth-cta" type="submit">Log in</button>
+          <p id="signInError" class="no-results" hidden>Invalid account details.</p>
+          <p id="signInInfo" class="section-sub" hidden>Logging in...</p>
+        </form>
+
+        <form id="createAccountForm" class="auth-form" hidden>
+          <label>Full name
+            <input id="createFullName" type="text" placeholder="Jane Smith" required />
+          </label>
+          <label>Username
+            <input id="createUsername" type="text" placeholder="janesmith" required />
+          </label>
+          <label>Email
+            <input id="createEmail" type="email" placeholder="jane@email.com" required />
+          </label>
+          <label>Password
+            <input id="createPassword" type="password" placeholder="At least 8 characters" required />
+          </label>
+          <label>Confirm password
+            <input id="createConfirmPassword" type="password" placeholder="Repeat password" required />
+          </label>
+          <button id="createBtn" class="auth-cta" type="submit">Create account</button>
+          <p id="createError" class="no-results" hidden>Could not create account.</p>
+          <p id="createInfo" class="form-note" hidden>Account created.</p>
+        </form>
+
+        <p class="auth-mini">Approved users can sign in to the website. Only admins can open the admin panel.</p>
+      </article>
+
+      <aside class="auth-visual">
+        <img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=1600&q=80" alt="Family in front of a home" />
+      </aside>
+    </section>
+    <script src="signin.js?v=10"></script>
+  </body>
+</html>

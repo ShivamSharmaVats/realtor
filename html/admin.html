@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nero Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-page">
+    <section id="adminApp" class="admin-shell" hidden>
+      <aside class="admin-sidebar">
+        <h2>NERO</h2>
+        <p class="admin-side-note">Admin Control Center</p>
+        <nav class="admin-nav-links">
+          <button id="tabListingsBtn" class="admin-nav-btn admin-nav-btn-active" type="button">Listings</button>
+          <button id="tabHomepageBtn" class="admin-nav-btn" type="button">Homepage Content</button>
+          <button id="tabUsersBtn" class="admin-nav-btn" type="button">User Approvals</button>
+        </nav>
+        <a class="button button-secondary" href="index.html">Back to Site</a>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-top">
+          <div>
+            <h3>Nero Admin Dashboard</h3>
+            <p id="adminWelcome" class="section-sub">Loading profile...</p>
+          </div>
+          <button id="adminLogoutBtn" class="button button-secondary" type="button">Logout</button>
+        </header>
+
+        <section class="admin-stats-grid">
+          <article class="admin-stat-card">
+            <p>Pending Users</p>
+            <h4 id="pendingUsersCount">0</h4>
+          </article>
+          <article class="admin-stat-card">
+            <p>Total Local Listings</p>
+            <h4 id="localListingsCount">0</h4>
+          </article>
+        </section>
+
+        <section id="panelListings" class="admin-panel card">
+          <div class="admin-panel-head">
+            <h4>Property Listings</h4>
+            <p class="section-sub">Create or edit the properties shown on your frontend.</p>
+          </div>
+
+          <form id="adminProductForm" class="admin-product-form">
+            <input id="pTitle" type="text" placeholder="Title" required />
+            <select id="pMode" required>
+              <option value="buy">Buy</option>
+              <option value="rent">Rent</option>
+            </select>
+            <input id="pAddress" type="text" placeholder="Full address (required)" required />
+            <input id="pCity" type="text" placeholder="City" required />
+            <select id="pRegion" required>
+              <option value="high-desert">High Desert</option>
+              <option value="oak-hills">Oak Hills</option>
+              <option value="inland-empire">Inland Empire</option>
+              <option value="greater-la">Greater LA</option>
+              <option value="southwest">Southwest</option>
+            </select>
+            <input id="pBeds" type="number" placeholder="Beds" min="0" step="1" required />
+            <input id="pBaths" type="number" placeholder="Baths" min="0" step="0.5" required />
+            <input id="pSqft" type="number" placeholder="Sqft" min="100" step="1" required />
+            <input id="pPriceLabel" type="text" placeholder="Price label (ex: $435,000)" required />
+            <input id="pPriceValue" type="number" placeholder="Price value (ex: 435000)" required />
+            <input id="pImage" type="url" placeholder="Image URL" required />
+            <input id="pNote" type="text" placeholder="Note (optional)" />
+            <input id="pFeatures" type="text" placeholder="Features comma-separated" />
+            <button class="button" type="submit">Save Listing</button>
+          </form>
+
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Image</th>
+                  <th>Name</th>
+                  <th>Address</th>
+                  <th>Type</th>
+                  <th>City</th>
+                  <th>Price</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="adminTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panelHomepage" class="admin-panel card" hidden>
+          <div class="admin-panel-head">
+            <h4>Homepage Content</h4>
+            <p class="section-sub">Everything below updates the live website instantly.</p>
+          </div>
+
+          <form id="homeConfigForm" class="admin-product-form">
+            <input id="cfgHeroTitle" type="text" placeholder="Hero Title (use <br /> for second line)" required />
+            <input id="cfgOakTitle" type="text" placeholder="Oak Hills Section Title" required />
+            <input id="cfgOakSubtitle" type="text" placeholder="Oak Hills Subtitle" required />
+            <input id="cfgTrendingTitle" type="text" placeholder="Trending Title" required />
+            <input id="cfgTrendingSubtitle" type="text" placeholder="Trending Subtitle" required />
+            <input id="cfgSellingTitle" type="text" placeholder="Selling Soon Title" required />
+            <input id="cfgSellingSubtitle" type="text" placeholder="Selling Soon Subtitle" required />
+            <button class="button" type="submit">Save Homepage Text</button>
+          </form>
+
+          <div class="admin-panel-head" style="margin-top: 1rem;">
+            <h4>Trending Listings Selection</h4>
+            <p class="section-sub">Choose listings to show in the Trending row.</p>
+          </div>
+          <div id="cfgTrendingPick" class="card-grid"></div>
+
+          <div class="admin-panel-head" style="margin-top: 1rem;">
+            <h4>Selling Soon Listings Selection</h4>
+            <p class="section-sub">Choose listings to show in the Selling Soon row.</p>
+          </div>
+          <div id="cfgSellingPick" class="card-grid"></div>
+          <div style="margin-top: 0.8rem;">
+            <button id="saveHomeRowsBtn" class="button" type="button">Save Homepage Rows</button>
+            <p id="homeConfigMsg" class="form-note"></p>
+          </div>
+        </section>
+
+        <section id="panelUsers" class="admin-panel card" hidden>
+          <div class="admin-panel-head">
+            <h4>Pending User Approvals</h4>
+            <p class="section-sub">Approve new accounts before they can sign in.</p>
+          </div>
+
+          <p id="userActionMsg" class="form-note"></p>
+
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Username</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th>Active</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="pendingUsersBody"></tbody>
+            </table>
+          </div>
+
+          <div class="admin-panel-head" style="margin-top: 1rem;">
+            <h4>Recent User Activity</h4>
+            <p class="section-sub">Live actions captured from signed-in users on the site.</p>
+          </div>
+          <div id="recentActivityList" class="card-grid"></div>
+        </section>
+      </main>
+    </section>
+
+    <script src="admin.js?v=12"></script>
+  </body>
+</html>

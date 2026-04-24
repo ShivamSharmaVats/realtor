@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Property Details | Nero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav-wrap">
+      <nav class="top-nav">
+        <div class="top-nav-group">
+          <a href="listings.html">Buy</a>
+          <a href="rent.html">Rent</a>
+          <a href="sell.html">Sell</a>
+          <a href="mortgage.html">Get a mortgage</a>
+          <a href="agents.html">Find an agent</a>
+        </div>
+
+        <a class="nero-logo" href="index.html" aria-label="Nero home">
+          <span class="nero-mark"></span>
+          <span>Nero</span>
+        </a>
+
+        <div class="top-nav-group top-nav-right">
+          <a href="manage-rentals.html">Manage rentals</a>
+          <a href="advertise.html">Advertise</a>
+          <a href="help.html">Get help</a>
+          <a class="signin-btn" href="signin.html?v=10">Sign in</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="z-layout house-detail-page" data-house-detail>
+      <aside class="z-left-rail" aria-label="Quick actions">
+        <a href="listings.html"><span>🔍</span>Search</a>
+        <a href="help.html"><span>🏷️</span>Updates</a>
+        <a href="rent.html"><span>❤️</span>Favorites</a>
+        <a href="mortgage.html"><span>💲</span>Home Loans</a>
+        <a href="help.html"><span>📥</span>Inbox</a>
+      </aside>
+
+      <section class="house-split">
+        <div class="house-map-pane card">
+          <div class="house-map-head">
+            <h3 id="houseMapTitle">Map Location</h3>
+            <a id="houseMapLink" class="button button-secondary" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+          <iframe id="houseMapFrame" class="house-map-frame" title="Property map" loading="lazy"></iframe>
+        </div>
+
+        <div class="house-info-pane">
+          <div class="back-row" style="margin-bottom:0.8rem;">
+            <a id="backToResults" class="button button-secondary" href="listings.html">Back to results</a>
+            <a class="button" href="sell.html">Contact seller agent</a>
+          </div>
+
+          <article class="card house-main-card">
+            <img id="houseImage" class="detail-image" src="" alt="Property image" />
+            <div class="house-main-content">
+              <h1 id="houseTitle">Loading...</h1>
+              <p id="housePrice" class="price"></p>
+              <p id="houseAddress" class="section-sub"></p>
+              <div id="houseFacts" class="detail-facts"></div>
+              <div class="card-grid" id="houseFeatures"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Property details</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

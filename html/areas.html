@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Areas | Home Match Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1><a href="index.html">Home Match Guide</a></h1>
+        <div class="nav-links">
+          <a href="listings.html">Listings</a>
+          <a href="realtors.html">Realtors</a>
+          <a class="active" href="areas.html">Areas</a>
+          <a href="tools.html">Tools</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+      <section class="hero-content">
+        <p class="tag">Neighborhood Guide</p>
+        <h2>Compare regions before you choose a home</h2>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <h3>Find Something In Your Area Now</h3>
+        <form id="areaFinderForm" class="area-finder-form">
+          <input id="areaName" type="text" placeholder="City, ZIP, or region" />
+          <select id="intent" aria-label="Your goal">
+            <option value="buy">I want to buy</option>
+            <option value="sell">I want to sell</option>
+            <option value="rent">I want to rent</option>
+          </select>
+          <button type="submit" class="button">Check Area</button>
+        </form>
+        <p id="areaResult" class="area-result" aria-live="polite"></p>
+      </section>
+
+      <section class="section">
+        <h3>Region Snapshot</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>High Desert</h4>
+            <p>More space, desert views, and strong value compared to dense metro centers.</p>
+            <ul class="info-list">
+              <li>Popular: Victorville, Hesperia, Apple Valley</li>
+              <li>Best for: larger lots and suburban pace</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Inland Empire</h4>
+            <p>Balanced access to jobs, freeways, shopping, and family neighborhoods.</p>
+            <ul class="info-list">
+              <li>Popular: Riverside, Ontario, Rancho Cucamonga</li>
+              <li>Best for: commuters and mixed lifestyle</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Greater LA</h4>
+            <p>Urban convenience with stronger demand and tighter inventory.</p>
+            <ul class="info-list">
+              <li>Popular: Glendale, Pasadena, Long Beach</li>
+              <li>Best for: walkability and city access</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Southwest Markets</h4>
+            <p>Good for movers comparing California with Nevada or Arizona options.</p>
+            <ul class="info-list">
+              <li>Popular: Las Vegas, Phoenix suburbs</li>
+              <li>Best for: relocation and tax/cost planning</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>What To Evaluate In Any Area</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Daily Life</h4>
+            <ul class="info-list">
+              <li>Commute time during real traffic hours</li>
+              <li>Nearby groceries, parks, and clinics</li>
+              <li>Noise level at day and night</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Property Fit</h4>
+            <ul class="info-list">
+              <li>Lot size vs maintenance needs</li>
+              <li>Home age and renovation scope</li>
+              <li>HOA rules and monthly cost</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Long-Term Value</h4>
+            <ul class="info-list">
+              <li>Neighborhood demand trend</li>
+              <li>Future development nearby</li>
+              <li>Rental potential if plans change</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Home Match Guide • Area insights beyond one market</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

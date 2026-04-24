@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Home Match Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1><a href="index.html">Home Match Guide</a></h1>
+        <div class="nav-links">
+          <a href="listings.html">Listings</a>
+          <a href="realtors.html">Realtors</a>
+          <a href="areas.html">Areas</a>
+          <a href="tools.html">Tools</a>
+          <a class="active" href="contact.html">Contact</a>
+        </div>
+      </nav>
+      <section class="hero-content">
+        <p class="tag">Get Support</p>
+        <h2>Tell us your area and we will point you to the right next step</h2>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <h3>Find Something In Your Area Now</h3>
+        <form id="areaFinderForm" class="area-finder-form">
+          <input id="areaName" type="text" placeholder="City or ZIP" />
+          <select id="intent" aria-label="Your goal">
+            <option value="buy">I want to buy</option>
+            <option value="sell">I want to sell</option>
+            <option value="rent">I want to rent</option>
+          </select>
+          <button type="submit" class="button">Get Direction</button>
+        </form>
+        <p id="areaResult" class="area-result" aria-live="polite"></p>
+      </section>
+
+      <section class="section">
+        <h3>Contact Information</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Main Line</h4>
+            <p>(760) 555-0142</p>
+            <p>Mon-Fri, 8:00 AM to 7:00 PM</p>
+          </article>
+          <article class="card">
+            <h4>Email</h4>
+            <p>hello@homematchguide.com</p>
+            <p>Average response in under one business day</p>
+          </article>
+          <article class="card">
+            <h4>Office</h4>
+            <p>123 Desert View Dr</p>
+            <p>Victorville, CA 92392</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>What To Include In Your Message</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>For Buyers</h4>
+            <ul class="info-list">
+              <li>Target areas and price range</li>
+              <li>Must-have home features</li>
+              <li>Ideal move-in timeline</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>For Sellers</h4>
+            <ul class="info-list">
+              <li>Property location and condition</li>
+              <li>Target listing timeline</li>
+              <li>Any renovation plans before listing</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>For Renters</h4>
+            <ul class="info-list">
+              <li>Preferred neighborhoods</li>
+              <li>Budget and bedroom count</li>
+              <li>Lease start date</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Home Match Guide • Local and regional support for your next move</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

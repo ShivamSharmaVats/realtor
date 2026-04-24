@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nero Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav-wrap">
+      <nav class="top-nav">
+        <div class="top-nav-group">
+          <a href="listings.html">Buy</a>
+          <a href="rent.html">Rent</a>
+          <a href="sell.html">Sell</a>
+          <a href="mortgage.html">Get a mortgage</a>
+          <a href="agents.html">Find an agent</a>
+        </div>
+
+        <a class="nero-logo" href="index.html" aria-label="Nero home">
+          <span class="nero-mark"></span>
+          <span>Nero</span>
+        </a>
+
+        <div class="top-nav-group top-nav-right">
+          <a href="manage-rentals.html">Manage rentals</a>
+          <a href="advertise.html">Advertise</a>
+          <a href="help.html">Get help</a>
+          <a class="signin-btn" href="signin.html?v=10">Sign in</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="z-layout">
+      <aside class="z-left-rail" aria-label="Quick actions">
+        <a href="listings.html"><span>🔍</span>Search</a>
+        <a href="help.html"><span>🏷️</span>Updates</a>
+        <a href="rent.html"><span>❤️</span>Favorites</a>
+        <a href="mortgage.html"><span>💲</span>Home Loans</a>
+        <a href="help.html"><span>📥</span>Inbox</a>
+      </aside>
+
+      <div class="z-main">
+        <section class="z-hero">
+          <div class="z-hero-content">
+            <h1 id="homeHeroTitle">Rentals. Homes.<br />Agents. Loans.</h1>
+            <div class="z-hero-search">
+              <input type="text" placeholder="Enter an address, neighborhood, city, or ZIP code" />
+              <button type="button" aria-label="Search">🔎</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3 id="oakHillsTitle">Oak Hills Homes</h3>
+          <p id="oakHillsSubtitle" class="section-sub">This section is managed directly from your admin panel listings.</p>
+          <div class="scroll-row" id="oakHillsRow"></div>
+          <p id="oakHillsEmpty" class="section-sub" hidden>No Oak Hills homes added yet. Add one from admin panel.</p>
+        </section>
+
+        <section class="section">
+          <h3 id="trendingTitle">Trending Homes in Apple Valley, CA</h3>
+          <p id="trendingSubtitle" class="section-sub">Viewed and saved the most in the area over the past 24 hours</p>
+          <div class="scroll-row" id="trendingRow"></div>
+          <p id="trendingEmpty" class="section-sub" hidden>No trending listings selected in admin panel.</p>
+        </section>
+
+        <section class="section">
+          <article class="card">
+            <h3>Find homes you can afford with BuyAbility℠</h3>
+            <p class="section-sub">Answer a few questions. We’ll highlight homes you're likely to qualify for.</p>
+            <div class="card-grid">
+              <article class="card"><h4>Suggested target price</h4><p>$ - -</p></article>
+              <article class="card"><h4>BuyAbility℠</h4><p>$ - -</p></article>
+              <article class="card"><h4>Mo. payment</h4><p>$ - -</p></article>
+              <article class="card"><h4>Today's rate</h4><p>- - %</p></article>
+            </div>
+          </article>
+        </section>
+
+        <section class="section">
+          <h3 id="sellingSoonTitle">Selling Soon Homes in Apple Valley, CA</h3>
+          <p id="sellingSoonSubtitle" class="section-sub">Likely to sell in the next month based on list date, price, and property details</p>
+          <div class="scroll-row" id="sellingSoonRow"></div>
+          <p id="sellingSoonEmpty" class="section-sub" hidden>No selling soon listings selected in admin panel.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2026 Nero • Equal Housing Opportunity</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

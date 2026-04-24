@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realtors | Home Match Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <h1><a href="index.html">Home Match</a></h1>
+        <div class="nav-links">
+          <a href="listings.html">Buy</a>
+          <a href="listings.html">Rent</a>
+          <a class="active" href="realtors.html">Sell</a>
+        </div>
+      </nav>
+      <section class="hero-content">
+        <p class="tag">Realtors</p>
+        <h2>Pick by specialty</h2>
+      </section>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="scroll-row">
+          <article class="card">
+            <img class="realtor-photo" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Sarah Lopez" loading="lazy" />
+            <h4>Sarah Lopez</h4>
+            <p class="accent">First-time buyers</p>
+          </article>
+          <article class="card">
+            <img class="realtor-photo" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Marcus Reed" loading="lazy" />
+            <h4>Marcus Reed</h4>
+            <p class="accent">Investors</p>
+          </article>
+          <article class="card">
+            <img class="realtor-photo" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80" alt="Ana Morales" loading="lazy" />
+            <h4>Ana Morales</h4>
+            <p class="accent">Luxury homes</p>
+          </article>
+          <article class="card">
+            <img class="realtor-photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="David Kim" loading="lazy" />
+            <h4>David Kim</h4>
+            <p class="accent">Fast closings</p>
+          </article>
+          <article class="card">
+            <img class="realtor-photo" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Maya Chen" loading="lazy" />
+            <h4>Maya Chen</h4>
+            <p class="accent">Relocations</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <article class="card">
+          <form class="realtor-form" data-realtor="our team">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="3" required>I need a realtor in my area.</textarea>
+            </label>
+            <button type="submit" class="button">Send</button>
+            <p class="form-note" aria-live="polite"></p>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Match with the right realtor</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
